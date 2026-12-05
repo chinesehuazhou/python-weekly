@@ -156,7 +156,7 @@ As we publish more issues, we'll gradually make earlier content freely available
   - Shared 12 articles, 13 open-source projects
 - Issue 139: [Why People Always Want to Replace Data Analysts?](./docs/en/2026-02-07-weekly.md)
   - Shared 14 articles, 14 open-source projects
-- Issue 138: [Is It Being Killed by Incremental Improvements?](./docs/en/2026-01-31-weekly.md)
+- Issue 138: [Is Python Being Killed by Incremental Improvements?](./docs/en/2026-01-31-weekly.md)
   - Shared 12 articles, 12 open-source projects
 - Issue 137: [What's New in pandas 3.0](./docs/en/2026-01-24-weekly.md)
   - Shared 12 articles, 12 open-source projects
@@ -164,13 +164,13 @@ As we publish more issues, we'll gradually make earlier content freely available
   - Shared 12 articles, 12 open-source projects
 - Issue 135: [Python 3.6-3.14 Performance](./docs/en/2026-01-10-weekly.md)
   - Shared 12 articles, 12 open-source projects
-- Issue 134: [How uv got so fast](./docs/en/2026-01-03-weekly.md)
+- Issue 134: [How uv Got So Fast](./docs/en/2026-01-03-weekly.md)
   - Shared 12 articles, 12 open-source projects
 - Issue 133: [Why You Should Read More Engineering Blogs](./docs/en/2025-12-27-weekly.md)
   - Shared 12 articles, 12 open-source projects
 - Issue 132: [30 Years of Freelancing with Python](./docs/en/2025-12-20-weekly.md)
   - Shared 12 articles, 12 open-source projects
-- Issue 131: [Build AI agents from scratch](./docs/en/2025-12-13-weekly.md)
+- Issue 131: [Building AI Agents from Scratch](./docs/en/2025-12-13-weekly.md)
   - Shared 12 articles, 12 open-source projects
 - Issue 130: [Django 6.0 is Here](./docs/en/2025-12-07-weekly.md)
   - Shared 12 articles, 12 open-source projects
@@ -180,7 +180,7 @@ As we publish more issues, we'll gradually make earlier content freely available
   - Shared 13 articles, 12 open-source projects
 - Issue 127: [A Plan for 5-10% Faster Free-Threaded JIT by Python 3.16](./docs/en/2025-11-15-weekly.md)
   - Shared 13 articles, 12 open-source projects, 2 audio/videos
-- Issue 126: [A modern static site generator](./docs/en/2025-11-08-weekly.md)
+- Issue 126: [A Modern Static Site Generator](./docs/en/2025-11-08-weekly.md)
   - Shared 12 articles, 12 open-source projects
 - Issue 125: [Personal AI Notebooks](./docs/en/2025-11-01-weekly.md)
   - Shared 12 articles, 12 open-source projects
@@ -190,7 +190,7 @@ As we publish more issues, we'll gradually make earlier content freely available
   - Shared 12 articles, 12 open-source projects, 3 audio/videos
 - Issue 122: [Python 3.14 is Here – But How Fast Is It Really?](./docs/en/2025-10-11-weekly.md)
   - Shared 12 articles, 12 open-source projects
-- Issue 121: [How Engineers Make High-Impact Decisions？](./docs/en/2025-09-27-weekly.md)
+- Issue 121: [How Engineers Make High-Impact Decisions?](./docs/en/2025-09-27-weekly.md)
   - Shared 12 articles, 12 open-source projects
 - [Season 4 Collection](./docs/2026-06-07-iweekly4.md)
   - Highlights from issues 91-120
@@ -338,7 +338,7 @@ As we publish more issues, we'll gradually make earlier content freely available
   - Shared 12 articles, 12 open-source projects, 5 books given away: "How the Network is Connected"
 - Issue 51: [Creating Beautiful Charts with Python](./docs/en/2024-05-18-weekly.md)
   - Shared 12 articles, 12 open-source projects, 5 books given away: "Illustrated IT Infrastructure"
-- Issue 50: [My Favorite Python 3.13 New Features!](./docs/en/example_zh.md)
+- Issue 50: [My Favorite Python 3.13 New Features!](docs/en/2024-05-12-weekly.md)
   - Shared 12 articles, 11 open-source projects, 2 audio/videos, 5 books given away: "Hackers and Painters (100,000 Copy Anniversary Edition)"
 - Issue 49: [Google Lays Off Python Team, Microsoft Open-Sources MS-DOS 4.0](./docs/en/2024-05-04-weekly.md)
   - Shared 12 articles, 12 open-source projects, 2 videos, 5 books given away: "Hello Algorithm"
