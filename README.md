@@ -67,17 +67,19 @@ As we publish more issues, we'll gradually make earlier content freely available
 
 | 📈 Statistics | 📊 Count |
 |:---:|:---:|
-| 📅 **Total Issues** | **177** |
-| 📝 **Total Articles** | **2143** |
-| 🚀 **Total Projects** | **2070** |
-| 🎵 **Total Audio/Video** | **141** |
-| 🔥 **Total Hot Topics** | **72** |
+| 📅 **Total Issues** | **178** |
+| 📝 **Total Articles** | **2155** |
+| 🚀 **Total Projects** | **2082** |
+| 🎵 **Total Audio/Video** | **142** |
+| 🔥 **Total Hot Topics** | **73** |
 | 📚 **Total Books** | **98** |
 
 </div>
 
 ## 🦄 Past Issues
 
+- Issue 178: [ty 1.0 Released; Free-Threaded Python 1.9× Faster](./docs/en/2026-12-07-weekly.md)
+  - Shared 12 articles, 12 open-source projects, 1 audio/video, 1 hot discussion
 - Issue 177: [Anthropic Redesigns Source Control with Scion](./docs/en/2026-11-30-weekly.md)
   - Shared 12 articles, 12 open-source projects, 1 hot discussion
 - Issue 176: [In Memoriam: Tim Peters (1952–2026); Microsoft agent-framework Compromised Twice on PyPI](./docs/en/2026-11-23-weekly.md)
