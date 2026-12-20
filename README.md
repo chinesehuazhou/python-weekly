@@ -67,17 +67,19 @@ As we publish more issues, we'll gradually make earlier content freely available
 
 | 📈 Statistics | 📊 Count |
 |:---:|:---:|
-| 📅 **Total Issues** | **179** |
-| 📝 **Total Articles** | **2167** |
-| 🚀 **Total Projects** | **2094** |
-| 🎵 **Total Audio/Video** | **144** |
-| 🔥 **Total Hot Topics** | **75** |
+| 📅 **Total Issues** | **180** |
+| 📝 **Total Articles** | **2179** |
+| 🚀 **Total Projects** | **2106** |
+| 🎵 **Total Audio/Video** | **146** |
+| 🔥 **Total Hot Topics** | **77** |
 | 📚 **Total Books** | **98** |
 
 </div>
 
 ## 🦄 Past Issues
 
+- Issue 180: [PEP 853: An API for JIT compilers in CPython; PEP 851: Add list.discard()](./docs/en/2026-12-21-weekly.md)
+  - Shared 12 articles, 12 open-source projects, 2 audio/videos, 2 hot discussions
 - Issue 179: [Python on the Backend is Dead](./docs/en/2026-12-14-weekly.md)
   - Shared 12 articles, 12 open-source projects, 2 audio/videos, 2 hot discussions
 - Issue 178: [ty 1.0 Released; Free-Threaded Python 1.9× Faster](./docs/en/2026-12-07-weekly.md)
